@@ -8,10 +8,11 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>AIExportFixerPro</AssemblyName>
     <RootNamespace>DPIFix.App</RootNamespace>
+    <Version>0.2.0</Version>
+    <!-- DpiPatcher.cs is written in C# 5 style; ignore nullable hints there. -->
+    <NoWarn>$(NoWarn);CS8600;CS8603;CS8618;CS8625</NoWarn>
   </PropertyGroup>
 
-  <ItemGroup>
-    <PackageReference Include="Magick.NET-Q8-AnyCPU" Version="14.8.0" />
-  </ItemGroup>
+  <!-- No image library: DPI is patched directly in the file bytes, so pixels are never re-encoded. -->
 
 </Project>
